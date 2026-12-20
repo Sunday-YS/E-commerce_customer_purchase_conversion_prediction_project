@@ -11,6 +11,7 @@ Maven Fuzzy Factory is an e-commerce company seeking to improve its revenue and 
 **Business Problem:** Maven Fuzzy Factory drives traffic across multiple marketing channels, ad creatives, and devices, yet only **6.83%** of sessions convert into orders. Management needs a predictive approach to identify high-intent sessions and optimize marketing spend.
 
 **Machine Learning Objective:** Predict the probability of session conversion (converted) using pre-purchase features and interpret which factors drive conversion odds up or down.
+
 ---
 # 3. Dataset Summary
 
