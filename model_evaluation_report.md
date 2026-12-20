@@ -18,7 +18,7 @@ Feature importance analysis identified **mobile device usage** as the single lar
 - **Customer Conversion:** The percentage of website visits (sessions) that result in a completed order:
 
 
-$$\text{Conversion Rate (\%)} = \left(\frac{\text{Total Orders}}{\text{Total Website Sessions}}\right) \times 100$$
+$$\text{Conversion Rate (\%\)} = \left(\frac{\text{Total Orders}}{\text{Total Website Sessions}}\right) \times 100$$
 
 - **Business Problem:** Only 6.83% of Maven Fuzzy Factory's website sessions convert into orders. Management needs to understand which incoming traffic sources, devices, and campaigns indicate high purchase intent so marketing spend and UX improvements can be prioritized.
 
@@ -43,6 +43,7 @@ The resulting dataset was then left-joined with the website_sessions.csv (472,87
 ### Performance Comparison on Test Set (94,575 sessions)
 
 | Metric | Standard Model (Default) | Balanced Model (class_weight='balanced') |
+|--------|--------------------------|------------------------------------------|
 | Accuracy | 0.9177 | 0.3775 |
 | Precision | 0.0000 | 0.1039 |
 | Recall | 0.0000 | 0.8605 |
