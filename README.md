@@ -46,6 +46,7 @@ Maven Fuzzy Factory is an e-commerce company seeking to improve its revenue and 
 # 5. Key Results
 
 | Model | Accuracy  | Precision | Recall | F1-Score | 
+|-------|-----------|-----------|--------|----------|
 | Standard Logistic Regression (Default) | 0.9177 | 0.0000 | 0.0000 | 0.0000 | 
 | Balanced Logistic Regression (class_weight='balanced') | 0.3775 | 0.1039 | 0.8605 | 0.1853 |
 
